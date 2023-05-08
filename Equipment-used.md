@@ -12,7 +12,7 @@
 * telecom agm 100ah Bateries
 
 # Fire tools
-* Multiquip WTE5C 525gal water trailer
+* Multiquip WTE5HP 525gal water trailer
 * IBC totes
 * 2 inch Trash/**high-pressure** pump
 * 2 inch fire hose and nozzles
