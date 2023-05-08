@@ -10,7 +10,7 @@
 * ubiquity 5Ghz microwave
 
 # Fire tools
-* Multiquip WTE5C 5225gal water trailer
+* Multiquip WTE5C 525gal water trailer
 * IBC totes
 * 2 inch Trash/**high-pressure** pump
 * 2 inch fire hose and nozzles
