@@ -1,0 +1,21 @@
+# Radio gear
+* Commercial two-way handheld/mobile radios programed for GMRS 
+* Commercial DMR capable repeaters
+* UHF Duplexers
+* 50 Foot RG-400 coax
+* Samulex 13.8 volt +20amp PSU/Battery chargers (where utilities are available)
+* Morning Star MPPT solar controller
+* 330w watt solar panel
+* Antennas vary by location and use.
+* ubiquity 5Ghz microwave
+
+# Fire tools
+* Multiquip WTE5C 5225gal water trailer
+* IBC totes
+* 2 inch Trash/**high-pressure** pump
+* 2 inch fire hose and nozzles
+* 1 1/2 fire hose and nozzles
+* Scotty "THROUGH-THE-PUMP" Foam Eductor and Mixer
+* Roouge hoe/McLeod Fire Tool
+* Shovel
+* Ax
