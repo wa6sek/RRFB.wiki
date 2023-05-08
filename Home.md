@@ -14,7 +14,7 @@ Mission - page to be developed.
 [Responce plan](https://github.com/wa6sek/RRFB/wiki/Response-Plan)
 
 
-Radio Plan
+[Radio Plan](https://github.com/wa6sek/RRFB/wiki/Radio-Plan)
 
 [TwoWay radio explaiined. ](https://github.com/wa6sek/RRFB/wiki/Understanding-Twoway-radio)
 
