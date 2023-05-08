@@ -6,7 +6,7 @@
 * GMRS can use and deploy Repeaters for better coverage.
 * Anyone can purchase GMRS twoway radios from Big5, BassPro, Walmart, etc.
 * They count only on others having radios, not towers to make them work.
-* Commercial radios can be programed for added functionality including paging alerts.
+* Commercial radios can be programed for added functionality including paging alerts and using repeaters.
 
 
 
