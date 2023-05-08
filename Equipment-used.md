@@ -8,6 +8,8 @@
 * 330w watt solar panel
 * Antennas vary by location and use.
 * ubiquity 5Ghz microwave
+* 48 inch JobBox
+* telecom agm 100ah Bateries
 
 # Fire tools
 * Multiquip WTE5C 525gal water trailer
@@ -19,3 +21,4 @@
 * Roouge hoe/McLeod Fire Tool
 * Shovel
 * Ax
+* linemans red marking tape 
