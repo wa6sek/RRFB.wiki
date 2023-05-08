@@ -1,6 +1,6 @@
 # Radio gear
-* Commercial two-way handheld/mobile radios programed for GMRS 
-* Commercial DMR capable repeaters
+* Commercial UHF two-way handheld/mobile radios programed for GMRS 
+* Commercial UHF DMR capable repeaters
 * UHF Duplexers
 * 50 Foot RG-400 coax
 * Samulex 13.8 volt +20amp PSU/Battery chargers (where utilities are available)
