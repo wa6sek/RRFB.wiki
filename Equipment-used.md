@@ -16,7 +16,7 @@
 * IBC totes
 * 2 inch Trash/**high-pressure** pump
 * 2 inch fire hose and nozzles
-* 1 1/2 fire hose and nozzles
+* 1 inch fire hose and nozzles
 * Scotty "THROUGH-THE-PUMP" Foam Eductor and Mixer
 * Roouge hoe/McLeod Fire Tool
 * Shovel
