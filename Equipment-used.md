@@ -17,8 +17,9 @@
 * 2 inch Trash/**high-pressure** pump
 * 2 inch fire hose and nozzles
 * 1 inch fire hose and nozzles
+* 2 1/2 inch to 2 inch hose adapter (Common for coupling fire engines to work as a tanker)
 * Scotty "THROUGH-THE-PUMP" Foam Eductor and Mixer
-* Roouge hoe/McLeod Fire Tool
+* Rouge hoe/McLeod Fire Tool
 * Shovel
 * Ax
-* linemans red marking tape 
+* linemans red marking tape (marking path for engines)
